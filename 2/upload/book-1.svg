@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#efe6d2"/>
+  <ellipse cx="400" cy="520" rx="220" ry="22" fill="#000" opacity=".08"/>
+  <g transform="">
+  <rect x="290" y="118" width="220" height="334" rx="6" fill="#2f5d8a"/>
+  <rect x="290" y="118" width="28" height="334" fill="#23476b"/>
+  <text x="414" y="262" text-anchor="middle" font-family="Verdana, sans-serif" font-size="58" font-weight="bold" fill="#ffffff">PHP</text>
+  <rect x="352" y="292" width="124" height="10" rx="4" fill="#ffffff" opacity=".7"/>
+  <rect x="368" y="314" width="92" height="10" rx="4" fill="#ffffff" opacity=".5"/>
+  </g>
+  <text x="776" y="580" text-anchor="end" font-family="Verdana, sans-serif" font-size="20" fill="#000" opacity=".35">фото 1</text>
+</svg>

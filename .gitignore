@@ -1,0 +1,21 @@
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+*.local.php
+*.pem
+*.key
+db.env
+password
+
+# Фотографии пользователей. Примеры SVG нужны для первого запуска.
+/2/upload/*
+!/2/upload/*.svg
+
+# Временные файлы и настройки редакторов
+*.log
+*.swp
+.DS_Store
+.idea/
+.vscode/
+vendor/

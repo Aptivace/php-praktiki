@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#dce3e8"/>
+  <ellipse cx="400" cy="520" rx="220" ry="22" fill="#000" opacity=".08"/>
+  <g transform="scale(.85) translate(70 50)">
+  <path d="M330 140 L400 172 L470 140 L560 190 L612 368 L560 384 L530 292 L530 482 L270 482 L270 292 L240 384 L188 368 L240 190 Z" fill="#b8612e"/>
+  <path d="M400 172 V482" stroke="#7d3f1c" stroke-width="6"/>
+  <path d="M330 140 L400 232 L470 140" fill="none" stroke="#7d3f1c" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="290" y="360" width="70" height="10" rx="4" fill="#7d3f1c"/><rect x="440" y="360" width="70" height="10" rx="4" fill="#7d3f1c"/>
+  </g>
+  <text x="776" y="580" text-anchor="end" font-family="Verdana, sans-serif" font-size="20" fill="#000" opacity=".35">фото 2</text>
+</svg>

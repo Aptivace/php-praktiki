@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#e3e8e0"/>
+  <ellipse cx="400" cy="520" rx="220" ry="22" fill="#000" opacity=".08"/>
+  <g transform="">
+  <rect x="300" y="110" width="200" height="380" rx="30" fill="#2b3340"/>
+  <rect x="322" y="132" width="90" height="120" rx="22" fill="#1f2530"/>
+  <circle cx="352" cy="165" r="18" fill="#0b0f15" stroke="#4a5363" stroke-width="5"/>
+  <circle cx="352" cy="220" r="18" fill="#0b0f15" stroke="#4a5363" stroke-width="5"/>
+  <circle cx="390" cy="192" r="7" fill="#f5d67a"/>
+  </g>
+  <text x="776" y="580" text-anchor="end" font-family="Verdana, sans-serif" font-size="20" fill="#000" opacity=".35">фото 3</text>
+</svg>
